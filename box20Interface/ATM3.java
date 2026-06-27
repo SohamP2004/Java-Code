@@ -1,0 +1,7 @@
+package box20Interface;
+
+public interface ATM3 {
+	void deposit(int amt1);
+	void withdraw(int amt2);
+	void checkBal();
+}
